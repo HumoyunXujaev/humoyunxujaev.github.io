@@ -69,15 +69,18 @@ UI = {
 }
 
 SUMMARY_HOME = T(
-    "Software engineer with 3+ years of production experience across backend (Go, Python), web frontend (Next.js, React) and Android (Kotlin). I build systems end to end, from database design to deployment, and care about clean, maintainable code. Founder of the outsourcing studio Capibara Solutions.",
-    "Software engineer с опытом 3+ года в production: backend (Go, Python), веб-фронтенд (Next.js, React) и Android (Kotlin). Делаю системы под ключ, от проектирования БД до деплоя, и ценю чистый, поддерживаемый код. Основатель аутсорс-студии Capibara Solutions.",
-    "Production'da 3+ yillik tajribaga ega dasturiy taʼminot muhandisi: backend (Go, Python), veb-frontend (Next.js, React) va Android (Kotlin). Tizimlarni maʼlumotlar bazasini loyihalashdan deploygacha toʻliq yarataman va toza, qoʻllab-quvvatlanadigan kodni qadrlayman. Capibara Solutions autsorsing studiyasi asoschisi.")
+    "Software engineer with 3+ years of production experience across backend (Go, Python, Node.js), web frontend (Next.js, React) and mobile (Kotlin, Kotlin Multiplatform for iOS and Android). I build systems end to end, from database design to deployment, and care about clean, maintainable code. Founder of the outsourcing studio Capibara Solutions.",
+    "Software engineer с опытом 3+ года в production: backend (Go, Python, Node.js), веб-фронтенд (Next.js, React) и мобильная разработка (Kotlin, Kotlin Multiplatform для iOS и Android). Делаю системы под ключ, от проектирования БД до деплоя, и ценю чистый, поддерживаемый код. Основатель аутсорс-студии Capibara Solutions.",
+    "Production'da 3+ yillik tajribaga ega dasturiy taʼminot muhandisi: backend (Go, Python, Node.js), veb-frontend (Next.js, React) va mobil ishlab chiqish (Kotlin, iOS va Android uchun Kotlin Multiplatform). Tizimlarni maʼlumotlar bazasini loyihalashdan deploygacha toʻliq yarataman va toza, qoʻllab-quvvatlanadigan kodni qadrlayman. Capibara Solutions autsorsing studiyasi asoschisi.")
 
-HEADLINE = T("Software Engineer | Backend (Go, Python), Full-Stack, Android",
-             "Software Engineer | Backend (Go, Python), Full-Stack, Android",
-             "Software Engineer | Backend (Go, Python), Full-Stack, Android")
+HEADLINE = T("Software Engineer | Backend (Go, Python, Node.js), Full-Stack, Mobile",
+             "Software Engineer | Backend (Go, Python, Node.js), Full-Stack, Mobile",
+             "Software Engineer | Backend (Go, Python, Node.js), Full-Stack, Mobile")
 
 HIGHLIGHTS = [
+    T("Built Rozi end to end, a verified real-estate platform for Tashkent: iOS and Android app from one Kotlin Multiplatform codebase, a NestJS API with ~125 endpoints, a React admin panel with finance analytics, and production infrastructure.",
+      "С нуля построил Rozi, платформу проверенной недвижимости для Ташкента: приложение для iOS и Android из одной кодовой базы на Kotlin Multiplatform, API на NestJS (~125 эндпоинтов), админ-панель на React с финансовой аналитикой и production-инфраструктура.",
+      "Rozi'ni noldan qurdim, Toshkent uchun tekshirilgan koʻchmas mulk platformasi: Kotlin Multiplatform'dagi bitta kod bazasidan iOS va Android ilova, NestJS API (~125 endpoint), moliyaviy analitikali React admin-panel va production-infratuzilma."),
     T("Built my own ML text classifier (scikit-learn) that screens ~25,000 messages per hour on CPU and cut paid LLM costs several-fold.",
       "Создал собственный ML-классификатор текста (scikit-learn), который отсеивает ~25 000 сообщений в час на CPU и сократил расходы на платную LLM в разы.",
       "Soatiga ~25 000 xabarni CPU'da saralaydigan oʻz ML matn klassifikatorimni (scikit-learn) yaratdim va pullik LLM xarajatlarini bir necha baravar kamaytirdim."),
@@ -313,6 +316,34 @@ B = {
   "Studiyaning uch tilli (EN/RU/UZ) saytini Flask'da yaratdim: SEO uchun JSON-LD, hreflang va sitemap'li server-rendering; bitta CSS va bitta kechiktirilgan JS fayl, WebP rasmlar, qatʼiy CSP hamda JavaScript'siz ham ishlaydigan spamdan himoyalangan ariza formasi (honeypot, yuborish tezligi tekshiruvi, rate limit)."),
 }
 
+# Rozi (client project) is added to the bullet bank below.
+B.update({
+ "rz_product": T(
+  "Designed and built Rozi from scratch, a verified real-estate platform for Tashkent where a moderator checks every listing on site (ownership documents, photos, freshness every 15 days): iOS and Android app, API, admin panel, landing page and production infrastructure.",
+  "С нуля спроектировал и разработал Rozi, платформу проверенной недвижимости в Ташкенте, где модератор проверяет каждый объект на месте (документы о собственности, фото, актуальность раз в 15 дней): приложение для iOS и Android, API, админ-панель, лендинг и production-инфраструктура.",
+  "Rozi'ni noldan loyihalab yaratdim: Toshkentdagi tekshirilgan koʻchmas mulk platformasi, unda moderator har bir obyektni joyida tekshiradi (mulk hujjatlari, rasmlar, har 15 kunda dolzarblik): iOS va Android ilova, API, admin-panel, lending va production-infratuzilma."),
+ "rz_mobile": T(
+  "Built the iOS and Android apps from one Kotlin Multiplatform + Compose Multiplatform codebase: 12 main screens including a filtered catalog, Yandex Maps, rent, purchase and viewing requests, roommate search, favorites and payments; Uzbek by default with Russian.",
+  "Сделал приложения для iOS и Android из одной кодовой базы на Kotlin Multiplatform + Compose Multiplatform: 12 основных экранов, включая каталог с фильтрами, Яндекс Карты, заявки на аренду, покупку и показ, поиск соседа, избранное и платежи; узбекский по умолчанию и русский.",
+  "Kotlin Multiplatform + Compose Multiplatform'dagi bitta kod bazasidan iOS va Android ilovalarini yaratdim: 12 ta asosiy ekran, jumladan filtrli katalog, Yandex Xaritalar, ijara, sotib olish va koʻrishga arizalar, qoʻshni qidirish, sevimlilar va toʻlovlar; standart til oʻzbekcha, ruscha ham bor."),
+ "rz_api": T(
+  "Built a NestJS + TypeScript API on PostgreSQL (Prisma) with ~125 endpoints and 30 data models: login by Telegram code, catalog search, a CRM for leads and viewings, deals, cash and Payme payments, moderation, finance analytics and an audit log of staff actions.",
+  "Разработал API на NestJS + TypeScript и PostgreSQL (Prisma): ~125 эндпоинтов и 30 моделей данных: вход по коду из Telegram, поиск по каталогу, CRM заявок и показов, сделки, оплата наличными и через Payme, модерация, финансовая аналитика и журнал действий сотрудников.",
+  "NestJS + TypeScript va PostgreSQL (Prisma) asosida API yaratdim: ~125 endpoint va 30 ta maʼlumot modeli: Telegram kodi orqali kirish, katalog boʻyicha qidiruv, arizalar va koʻrishlar CRM'i, bitimlar, naqd va Payme orqali toʻlov, moderatsiya, moliyaviy analitika va xodimlar harakatlari jurnali."),
+ "rz_panel": T(
+  "Built a React admin and moderator panel with 19 sections, including a finance dashboard (revenue by income type, debts, funnel, GMV, take rate) with custom interactive SVG charts and translation checks at build time.",
+  "Сделал админ-панель и панель модератора на React: 19 разделов, включая финансовый дашборд (выручка по видам дохода, долги, воронка, GMV, take rate) с собственными интерактивными SVG-графиками и проверкой переводов при сборке.",
+  "React'da admin va moderator paneli yaratdim: 19 boʻlim, jumladan moliyaviy dashboard (daromad turlari boʻyicha tushum, qarzlar, voronka, GMV, take rate), oʻzim yozgan interaktiv SVG-grafiklar va yigʻishda tarjimalarni tekshirish bilan."),
+ "rz_quality": T(
+  "Covered the API with 56 end-to-end tests in 15 suites and recorded UI tours of every app screen in both languages; deployed on Docker Compose with Caddy HTTPS, S3 storage (SeaweedFS), backups and a 27-check production smoke script.",
+  "Покрыл API 56 e2e-тестами в 15 наборах и записал UI-туры по всем экранам приложения на двух языках; деплой на Docker Compose с HTTPS через Caddy, S3-хранилищем (SeaweedFS), бэкапами и скриптом проверки production из 27 пунктов.",
+  "API'ni 15 toʻplamdagi 56 ta e2e-test bilan qamradim va ilovaning barcha ekranlari boʻyicha ikki tilda UI-turlar yozdim; Caddy orqali HTTPS, S3-ombor (SeaweedFS), zaxira nusxalar va 27 bandli production tekshiruv skripti bilan Docker Compose'da deploy qildim."),
+ "rz_security": T(
+  "Built in security and store compliance: closed database, Redis and S3 ports, signed links to private files, EXIF/GPS removal from photos, staff roles and permissions, two-person confirmation of cash, content reporting and account deletion for App Store and Google Play.",
+  "Заложил безопасность и требования сторов: закрытые порты БД, Redis и S3, подписанные ссылки на приватные файлы, удаление EXIF/GPS из фото, роли и права сотрудников, подтверждение наличных двумя людьми, жалобы на контент и удаление аккаунта для App Store и Google Play.",
+  "Xavfsizlik va doʻkon talablarini joriy qildim: maʼlumotlar bazasi, Redis va S3 portlari yopiq, maxfiy fayllarga imzolangan havolalar, rasmlardan EXIF/GPS olib tashlash, xodimlar rollari va huquqlari, naqd pulni ikki kishi tasdiqlashi, kontent ustidan shikoyat va App Store hamda Google Play uchun akkauntni oʻchirish."),
+})
+
 REMOTE = T("Remote", "Удалённо", "Masofaviy")
 PRESENT_LOGIT = T("Jun 2023 – Present", "Июнь 2023 – н. в.", "Iyun 2023 – hozirgacha")
 
@@ -387,6 +418,13 @@ E = {
    role=T("Full-Stack Engineer (freelance)", "Full-Stack-инженер (фриланс)", "Full-Stack muhandis (frilans)"),
    dates=T("2026", "2026", "2026"), place=REMOTE,
    stack="Python · FastAPI · async SQLAlchemy · PostgreSQL · Alembic · aiogram · LLM · Whisper · Docker · Caddy"),
+ "rozi": dict(company="Rozi",
+   about=T("client project · verified real-estate platform, web live, apps launching Dec 2026",
+           "клиентский проект · платформа проверенной недвижимости, сайт работает, приложения выходят в декабре 2026",
+           "mijoz loyihasi · tekshirilgan koʻchmas mulk platformasi, sayt ishlamoqda, ilovalar 2026-yil dekabrida chiqadi"),
+   role=T("Full-Stack & Mobile Engineer (freelance)", "Full-Stack и мобильный инженер (фриланс)", "Full-Stack va mobil muhandis (frilans)"),
+   dates=T("2026", "2026", "2026"), place=PERSON["location"],
+   stack="Kotlin Multiplatform · Compose Multiplatform · Ktor · NestJS · TypeScript · Prisma · PostgreSQL · Redis · React · Docker · Caddy"),
  "capibara": dict(company="Capibara Solutions",
    about=T("my software outsourcing studio · founder", "моя аутсорс-студия разработки · основатель", "dasturiy autsorsing studiyam · asoschi"),
    role=T("Founder · Full-Stack Engineer", "Основатель · Full-Stack-инженер", "Asoschi · Full-Stack muhandis"),
@@ -423,7 +461,7 @@ ARCH = T("Microservices, SOLID, Clean Architecture, REST & gRPC APIs, high-load 
 OPS = "Docker, Docker Compose, CI/CD, Nginx, Caddy, Cloudflare, Certbot, Linux / WSL, VPS, Git / GitHub, Sentry"
 AI = ("ML text classification (scikit-learn), RAG pipelines, vector search, LLM tool calling, LangChain, DeepSeek, Whisper speech-to-text, "
       "AmoCRM / Telegram / Instagram APIs, Telegram bots & Mini Apps (aiogram, Telethon)")
-ANDROID = ("Kotlin, Coroutines, StateFlow / LiveData, MVVM, Clean Architecture, Room, SharedPreferences, "
+ANDROID = ("Kotlin Multiplatform, Compose Multiplatform (iOS + Android), Ktor, Koin, Coil, Kotlin, Coroutines, StateFlow / LiveData, MVVM, Clean Architecture, Room, SharedPreferences, "
            "Retrofit / OkHttp, RecyclerView, ConstraintLayout, Media3 / ExoPlayer, Android TV / Leanback, Jetpack Compose (basics)")
 FRONT = "Next.js (App Router, SSR), React, TypeScript, TanStack Query, Redux, Tailwind CSS, Framer Motion"
 
@@ -444,6 +482,7 @@ VARIANTS = [
    "Production'da 3+ yillik tajribaga ega dasturiy taʼminot muhandisi: backend (Go, Python), veb-frontend (Next.js, React) va Android (Kotlin). IPTV/VOD platforma servislarini PHP'dan Go mikroservislariga oʻtkazdim, yuqori yuklamali servisning xotira sarfini 15 baravar kamaytirdim, bolalar Android-ilovasini Java'dan Kotlin'ga regressiyalarsiz qayta yozdim hamda AI va SaaS mahsulotlarini toʻliq yaratdim, jumladan oʻzimning yuk birjasi startapini va ovozli AI-yordamchili ishlab turgan ombor ilovasini. Capibara Solutions autsorsing studiyasi asoschisi."),
   entries=[
    ("freelance", {}, [
+     ("rozi", ["rz_product", "rz_mobile", "rz_api", "rz_panel"]),
      ("capibara", ["cb_founder", "cb_site"]),
      ("lemonship", ["ls_founder", "ls_parsing", "ls_ml", "ls_perf", "ls_features", "ls_stack", "ls_money"]),
      ("sklad", ["sk_product", "sk_ai", "sk_ledger", "sk_fx", "sk_quality"]),
@@ -462,7 +501,7 @@ VARIANTS = [
      "ikids_rewrite", "ikids_release", "ikids_tv", "itv_promo_android"]),
   ],
   skills=[(L_LANG, "Go, Python, Kotlin, Java, TypeScript, JavaScript, SQL, C++, PHP"),
-          (L_BACK, "FastAPI, Django, Flask, Gin, Express.js, NestJS, REST, gRPC, JWT"),
+          (L_BACK, "FastAPI, Django, Flask, Gin, Node.js, NestJS, Express.js, Prisma, REST, gRPC, JWT"),
           (L_ASYNC, "asyncio, RabbitMQ, Celery, Redis, background workers"),
           (L_DB, "PostgreSQL (SQLAlchemy, Alembic), ClickHouse, pgvector, MongoDB, Redis, MinIO"),
           (L_FRONT, FRONT),
@@ -481,6 +520,7 @@ VARIANTS = [
   entries=[
    ("itv", {}, ["itv_migration", "itv_notify", "itv_gateway", "itv_proxy", "itv_stability", "itv_team", "itv_promo"]),
    ("freelance", {}, [
+     ("rozi", ["rz_product", "rz_api", "rz_security", "rz_quality"]),
      ("capibara", ["cb_founder"]),
      ("lemonship", ["ls_founder", "ls_parsing", "ls_ml", "ls_perf", "ls_stack", "ls_money"]),
      ("sklad", ["sk_product", "sk_ledger", "sk_ai", "sk_fx", "sk_quality"]),
@@ -492,7 +532,7 @@ VARIANTS = [
    ]),
   ],
   skills=[(L_LANG, "Go, Python, SQL, TypeScript, JavaScript, Kotlin, Java, C++, PHP"),
-          (L_BACK, "Gin, FastAPI, Django, Flask, Express.js, NestJS, REST, gRPC, JWT"),
+          (L_BACK, "Gin, FastAPI, Django, Flask, Node.js, NestJS, Express.js, Prisma, REST, gRPC, JWT"),
           (L_ASYNC, "gRPC, RabbitMQ, Celery, asyncio, Redis, background workers"),
           (L_DB, "PostgreSQL (SQLAlchemy, Alembic), ClickHouse, Redis, pgvector, MongoDB, MinIO"),
           (L_ARCH, ARCH), (L_OPS, OPS), (L_AI, AI)]),
@@ -508,6 +548,7 @@ VARIANTS = [
   entries=[
    ("itv", {}, ["itv_migration", "itv_notify", "itv_gateway", "itv_proxy", "itv_stability", "itv_team", "itv_promo"]),
    ("freelance", {}, [
+     ("rozi", ["rz_product", "rz_api", "rz_quality"]),
      ("capibara", ["cb_founder"]),
      ("lemonship", ["ls_founder", "ls_parsing", "ls_ml", "ls_perf", "ls_stack"]),
      ("sklad", ["sk_product", "sk_ledger", "sk_ai", "sk_quality"]),
@@ -539,6 +580,7 @@ VARIANTS = [
    "Python'da yuqori yuklamali asinxron tizimlar yaratishda 3+ yillik tajribaga ega backend-muhandis. Ixtisosligim: ilgʻor asyncio, FastAPI mikroservislari va PostgreSQL/Redis optimallashtirish: servislarni toza arxitekturadan Docker'da deploy va production'dagi nosozliklarni bartaraf etishgacha olib boraman. Shuningdek, yuk birjasi startapiga asos solib uni yakka oʻzim qurdim va ovozli AI-yordamchili ishlab turgan ombor ilovasini yaratdim."),
   entries=[
    ("freelance", {}, [
+     ("rozi", ["rz_product", "rz_api"]),
      ("capibara", ["cb_founder"]),
      ("lemonship", ["ls_founder", "ls_parsing", "ls_ml", "ls_perf", "ls_stack", "ls_money"]),
      ("sklad", ["sk_product", "sk_ai", "sk_ledger", "sk_fx", "sk_quality"]),
@@ -571,6 +613,7 @@ VARIANTS = [
    "Next.js, React va TypeScript'da production veb-ilovalar yaratishda 3+ yillik tajribaga ega frontend-muhandis. Hisob-kitob SaaS-platformasining butun frontendini (moliyaviy hisobotlar, dashboardlar, tasdiqlashlar, RU/UZ lokalizatsiya) va SSR/SEO'li internet-doʻkonni noldan yaratdim. Go va Python'dagi backend tajribam interfeyslarni real API va maʼlumotlar atrofida loyihalashga yordam beradi."),
   entries=[
    ("freelance", {}, [
+     ("rozi", ["rz_product", "rz_panel", "rz_mobile"], dict(stack="React · TypeScript · Vite · Compose Multiplatform · NestJS · PostgreSQL")),
      ("capibara", ["cb_founder", "cb_site"]),
      ("lemonship", ["ls_founder", "ls_ml", "ls_features", "ls_stack"],
       dict(stack="Next.js 14 · React · TypeScript · Tailwind CSS · Telegram Mini App · Django/DRF")),
@@ -586,28 +629,29 @@ VARIANTS = [
                 stack="Kotlin · Android · Go · gRPC"), ["ikids_rewrite", "ikids_release", "itv_migration"]),
   ],
   skills=[(L_LANG, "TypeScript, JavaScript, HTML, CSS, SQL, Python, Go, PHP, C++"),
-          (L_FRONT, FRONT + ", Telegram Mini Apps, Sanity.io, Leaflet"),
+          (L_FRONT, FRONT + ", Vite, Telegram Mini Apps, Sanity.io, Leaflet"),
           (L_UI, T("Figma, component-level design, pixel-perfect responsive layouts, i18n (EN/RU/UZ), dashboards and data reports, SEO (JSON-LD, hreflang), accessibility",
                    "Figma, компонентный дизайн, адаптивная pixel-perfect вёрстка, i18n (EN/RU/UZ), дашборды и отчёты, SEO (JSON-LD, hreflang), доступность",
                    "Figma, komponentli dizayn, moslashuvchan pixel-perfect sahifalash, i18n (EN/RU/UZ), dashboard va hisobotlar, SEO (JSON-LD, hreflang), qulaylik (accessibility)")),
-          (L_BACK, "Express.js, NestJS, FastAPI, Django, Flask, REST, JWT"),
+          (L_BACK, "Node.js, NestJS, Express.js, Prisma, FastAPI, Django, Flask, REST, JWT"),
           (L_DB, "PostgreSQL, MongoDB, Redis"),
           (L_OPS, "Docker, Nginx, Linux / VPS, Git / GitHub, CI/CD")]),
 
  dict(slug="android",
-  label=T("Android: Kotlin", "Android: Kotlin", "Android: Kotlin"),
+  label=T("Mobile: Kotlin, iOS + Android", "Мобильная: Kotlin, iOS + Android", "Mobil: Kotlin, iOS + Android"),
   desc=T("For Android / mobile vacancies.", "Для Android- и мобильных вакансий.", "Android va mobil vakansiyalar uchun."),
-  title=T("Android Engineer | Kotlin", "Android-инженер | Kotlin", "Android-muhandis | Kotlin"),
+  title=T("Mobile Engineer | Kotlin, Kotlin Multiplatform", "Мобильный инженер | Kotlin, Kotlin Multiplatform", "Mobil muhandis | Kotlin, Kotlin Multiplatform"),
   summary=T(
-   "Android engineer (Kotlin) who led a from-scratch Java-to-Kotlin rewrite of iKIDS, the children's app of the iTV.uz streaming platform, and shipped it to an active audience with zero critical bugs and no downtime. Comfortable with MVVM, Clean Architecture and Android TV / Leanback, with backend experience in Go and Python.",
-   "Android-инженер (Kotlin), который руководил переписыванием с нуля детского приложения iKIDS стриминговой платформы iTV.uz с Java на Kotlin и выпустил его для активной аудитории без критических ошибок и простоя. Уверенно работаю с MVVM, Clean Architecture и Android TV / Leanback; есть опыт backend на Go и Python.",
-   "iTV.uz striming platformasining bolalar uchun iKIDS ilovasini Java'dan Kotlin'ga noldan qayta yozishga rahbarlik qilgan va uni faol auditoriyaga jiddiy xatolar va uzilishlarsiz chiqargan Android-muhandis (Kotlin). MVVM, Clean Architecture va Android TV / Leanback bilan erkin ishlayman; Go va Python'da backend tajribam bor."),
+   "Android engineer (Kotlin) who led a from-scratch Java-to-Kotlin rewrite of iKIDS, the children's app of the iTV.uz streaming platform, and shipped it to an active audience with zero critical bugs and no downtime. Also built the iOS and Android apps of the Rozi real-estate platform from one Kotlin Multiplatform codebase. Comfortable with MVVM, Clean Architecture and Android TV / Leanback, with backend experience in Go, Python and Node.js.",
+   "Android-инженер (Kotlin), который руководил переписыванием с нуля детского приложения iKIDS стриминговой платформы iTV.uz с Java на Kotlin и выпустил его для активной аудитории без критических ошибок и простоя. Также сделал приложения для iOS и Android платформы недвижимости Rozi из одной кодовой базы на Kotlin Multiplatform. Уверенно работаю с MVVM, Clean Architecture и Android TV / Leanback; есть опыт backend на Go, Python и Node.js.",
+   "iTV.uz striming platformasining bolalar uchun iKIDS ilovasini Java'dan Kotlin'ga noldan qayta yozishga rahbarlik qilgan va uni faol auditoriyaga jiddiy xatolar va uzilishlarsiz chiqargan Android-muhandis (Kotlin). Shuningdek, Rozi koʻchmas mulk platformasining iOS va Android ilovalarini Kotlin Multiplatform'dagi bitta kod bazasidan yaratdim. MVVM, Clean Architecture va Android TV / Leanback bilan erkin ishlayman; Go, Python va Node.js'da backend tajribam bor."),
   entries=[
    ("itv", dict(role=T("Android Engineer, then Backend Engineer (Go)", "Android-разработчик, затем Backend-инженер (Go)",
                        "Android-dasturchi, keyin Backend-muhandis (Go)"),
                 stack="Kotlin · Java · Android SDK · MVVM · Clean Architecture · Android TV / Leanback · Go"),
     ["ikids_rewrite", "ikids_release", "ikids_tv", "itv_promo_android", "itv_migration"]),
    ("freelance", {}, [
+     ("rozi", ["rz_mobile", "rz_product", "rz_security"], dict(stack="Kotlin Multiplatform · Compose Multiplatform · Ktor · Koin · Coil · Yandex Maps · iOS + Android")),
      ("android_exp", ["android_concepts"]),
      ("capibara", ["cb_founder"]),
      ("sklad", ["sk_product", "sk_ai"]),
@@ -621,7 +665,7 @@ VARIANTS = [
   skills=[(L_LANG, "Kotlin, Java, Go, Python, TypeScript, SQL, C++"),
           (L_ANDROID, ANDROID),
           (L_ARCH, T("MVVM, Clean Architecture, SOLID", "MVVM, Clean Architecture, SOLID", "MVVM, Clean Architecture, SOLID")),
-          (L_BACK, "Go, gRPC, REST, FastAPI, PostgreSQL, Redis"),
+          (L_BACK, "Go, gRPC, NestJS, REST, FastAPI, PostgreSQL, Redis"),
           (L_OPS, "Git / GitHub, Docker, CI/CD, Linux")]),
 ]
 
@@ -642,6 +686,14 @@ PROJECTS = [
   role=T("Lead Android developer", "Ведущий Android-разработчик", "Yetakchi Android-dasturchi"),
   dates=E["itv"]["dates"], stack="Kotlin · Java · MVVM · Clean Architecture · Android TV / Leanback",
   bullets=["ikids_rewrite", "ikids_release", "ikids_tv"]),
+ dict(id="rozi", name="Rozi",
+  what=T("Platform for renting and buying verified homes and commercial property in Tashkent, plus roommate search. A moderator checks every listing on site, and the agency's operators handle the deals. iOS and Android apps, website and admin panel, all built by me for a client.",
+         "Платформа аренды и покупки проверенного жилья и коммерческой недвижимости в Ташкенте и поиска соседа. Каждый объект модератор проверяет на месте, сделки сопровождают операторы агентства. Приложения для iOS и Android, сайт и админ-панель, всё сделано мной для клиента.",
+         "Toshkentda tekshirilgan uy-joy va tijorat koʻchmas mulkini ijaraga olish va sotib olish hamda qoʻshni qidirish platformasi. Har bir obyektni moderator joyida tekshiradi, bitimlarni agentlik operatorlari olib boradi. iOS va Android ilovalar, sayt va admin-panel, barchasini mijoz uchun oʻzim yaratdim."),
+  role=T("Full-Stack & Mobile Engineer, sole developer", "Full-Stack и мобильный инженер, единственный разработчик", "Full-Stack va mobil muhandis, yagona dasturchi"),
+  dates=T("2026 · apps launching Dec 2026", "2026 · приложения выходят в декабре 2026", "2026 · ilovalar 2026-yil dekabrida"),
+  stack="Kotlin Multiplatform · Compose Multiplatform · Ktor · Koin · NestJS 11 · TypeScript · Prisma · PostgreSQL 16 · Redis · Zod · React 19 · Vite · Payme · Yandex Maps · Telegram Gateway · Docker · Caddy · SeaweedFS · Cloudflare",
+  bullets=["rz_product", "rz_mobile", "rz_api", "rz_panel", "rz_quality", "rz_security"], link="https://rozi.org.uz"),
  dict(id="logit-messaging", name="Logit: Telegram messaging engine",
   what=T("Asynchronous microservice for high-load Telegram mass messaging.",
          "Асинхронный микросервис для высоконагруженных Telegram-рассылок.",
@@ -865,7 +917,7 @@ ABOUT = [
 # Everything I know and have worked with (home page). Edit freely.
 TECH = [
  (T("Languages", "Языки", "Tillar"), "Go, Python, Kotlin, Java, TypeScript, JavaScript, SQL, C++, PHP, HTML, CSS"),
- (T("Backend", "Backend", "Backend"), "FastAPI, Django, Django REST Framework, Flask, Gin, Express.js, NestJS, Node.js, REST, gRPC, JWT"),
+ (T("Backend", "Backend", "Backend"), "FastAPI, Django, Django REST Framework, Flask, Gin, Node.js, NestJS, Express.js, Prisma, Zod, REST, gRPC, JWT"),
  (T("Async and queues", "Асинхронность и очереди", "Asinxronlik va navbatlar"),
   "asyncio, Celery, Celery Beat, RabbitMQ, Redis, background workers, outbox pattern"),
  (T("Databases and storage", "Базы данных и хранилища", "Maʼlumotlar bazalari va omborlar"),
@@ -873,14 +925,14 @@ TECH = [
  (T("AI and ML", "AI и ML", "AI va ML"),
   "scikit-learn (TF-IDF, logistic regression), RAG, vector search, LangChain, DeepSeek, OpenAI-compatible APIs, LLM tool calling, Whisper, rapidfuzz"),
  (T("Frontend", "Frontend", "Frontend"),
-  "Next.js (App Router, SSR), React, TanStack Query, Redux, Tailwind CSS, Framer Motion, Sanity.io, Leaflet, Jinja, vanilla JS"),
- (T("Android", "Android", "Android"),
-  "Android SDK, Coroutines, StateFlow / LiveData, MVVM, Clean Architecture, Room, SharedPreferences, Retrofit / OkHttp, RecyclerView, ConstraintLayout, Media3 / ExoPlayer, Android TV / Leanback, Jetpack Compose (basics)"),
+  "Next.js (App Router, SSR), React, Vite, TanStack Query, Redux, Tailwind CSS, Framer Motion, Sanity.io, Leaflet, Jinja, vanilla JS"),
+ (T("Mobile", "Мобильная разработка", "Mobil ishlab chiqish"),
+  "Kotlin Multiplatform, Compose Multiplatform (iOS + Android), Ktor, Koin, Coil, Android SDK, Coroutines, StateFlow / LiveData, MVVM, Clean Architecture, Room, SharedPreferences, Retrofit / OkHttp, RecyclerView, ConstraintLayout, Media3 / ExoPlayer, Android TV / Leanback, Jetpack Compose (basics)"),
  (T("Telegram", "Telegram", "Telegram"), "Bot API, aiogram, Telethon, Mini Apps (Web Apps)"),
  (T("DevOps", "DevOps", "DevOps"),
-  "Docker, Docker Compose, Nginx, Caddy, Cloudflare, Certbot, Gunicorn, Uvicorn, Linux / WSL, VPS, CI/CD, Git / GitHub, Sentry"),
- (T("Testing", "Тестирование", "Testlash"), "pytest, unit and integration tests, CI quality gates"),
- (T("Integrations", "Интеграции", "Integratsiyalar"), "AmoCRM, Instagram API, payment gateways, 1C, Excel (openpyxl)"),
+  "Docker, Docker Compose, Nginx, Caddy, Cloudflare, SeaweedFS (S3), Certbot, Gunicorn, Uvicorn, Linux / WSL, VPS, CI/CD, Git / GitHub, Sentry"),
+ (T("Testing", "Тестирование", "Testlash"), "pytest, end-to-end API tests, unit and integration tests, UI screenshot tours, CI quality gates"),
+ (T("Integrations", "Интеграции", "Integratsiyalar"), "Payme, Yandex Maps, Telegram Gateway, Cloudflare Turnstile, AmoCRM, Instagram API, payment gateways, 1C, Excel (openpyxl)"),
  (T("Architecture", "Архитектура", "Arxitektura"),
   T("Microservices, high-load systems, system design, SOLID, Clean Architecture",
     "Микросервисы, высоконагруженные системы, системный дизайн, SOLID, Clean Architecture",
@@ -907,6 +959,10 @@ PRINCIPLES = [
   T("100% of live traffic in [[Logit|#logit-messaging]] moved to a new service with no interruption, and the [[iKIDS|#ikids]] Android app was rewritten and shipped with zero critical bugs.",
     "100% боевого трафика в [[Logit|#logit-messaging]] переехало на новый сервис без перерыва, а Android-приложение [[iKIDS|#ikids]] переписано и выпущено без единой критической ошибки.",
     "[[Logit|#logit-messaging]]'da jonli trafikning 100% i yangi servisga uzilishsiz koʻchirildi, [[iKIDS|#ikids]] Android-ilovasi esa qayta yozilib, birorta jiddiy xatosiz chiqarildi.")),
+ (T("Make the safe way the default.", "Безопасный путь должен быть путём по умолчанию.", "Xavfsiz yoʻl standart yoʻl boʻlsin."),
+  T("In [[Rozi|#rozi]], a real-estate platform, a cash payment needs two staff members: one records it, another confirms it. Private documents open only through signed links, and photo location data is removed on upload.",
+    "В [[Rozi|#rozi]], платформе недвижимости, наличную оплату проводят два сотрудника: один принимает, другой подтверждает. Приватные документы открываются только по подписанным ссылкам, а геоданные из фото удаляются при загрузке.",
+    "Koʻchmas mulk platformasi [[Rozi|#rozi]]'da naqd toʻlovni ikki xodim rasmiylashtiradi: biri qabul qiladi, ikkinchisi tasdiqlaydi. Maxfiy hujjatlar faqat imzolangan havolalar orqali ochiladi, rasmlardagi joylashuv maʼlumotlari esa yuklashda oʻchiriladi.")),
  (T("Let AI suggest, let code decide.", "ИИ предлагает, решает код.", "AI taklif qiladi, kod hal qiladi."),
   T("The voice assistant in [[Sklad|#sklad]] can only act through the app's own API and validation, and it asks before changing anything.",
     "Голосовой помощник в [[Sklad|#sklad]] действует только через API и проверки самого приложения и спрашивает подтверждение перед любым изменением.",
