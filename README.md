@@ -1,25 +1,61 @@
 # humoyun-site
 
-Plain-HTML personal site: 3 languages (EN at root, /ru/, /uz/) × 9 pages
-(home, projects, about, 6 resume versions). No JavaScript, ~9 KB per page.
+My personal website and resumes: [humoyunxujaev.github.io](https://humoyunxujaev.github.io)
 
-## Edit
-All text lives in `content.py`. Change it, then run:
+It's a small static site in English, Russian and Uzbek. Every page is plain HTML with no framework and no tracking, so it loads almost instantly and prints cleanly to PDF. The idea comes from [motherfuckingwebsite.com](https://motherfuckingwebsite.com) and its follow-ups.
 
-    python3 build.py
+## What's inside
 
-The result is written to `site/`. Upload the **contents** of `site/` to any static host.
+| Page | What it shows |
+|---|---|
+| Home | Short intro, contacts, resumes, highlights, principles, tech stack |
+| Projects | Every project I've worked on, with role, stack and results |
+| About | Who I am outside of work: languages, sport, interests, photos |
+| Resumes | Six versions: general, backend, Go, Python, frontend, mobile |
 
-## Tailor a resume for a vacancy
-In `content.py → VARIANTS`, copy a block, give it a new `slug`, then reorder
-`entries` and bullet ids (bullets live once in `B`). Rebuild.
+Each page exists in three languages: English at the root, Russian in `/ru/` and Uzbek in `/uz/`.
 
-## Save a resume as PDF
-Open any resume page → Ctrl/Cmd + P → Save as PDF (A4). Navigation is hidden in print.
+## How it works
 
-## Free hosting (any one)
-- GitHub Pages: push `site/` contents to a repo → Settings → Pages.
-- Cloudflare Pages / Netlify: drag-and-drop the `site/` folder.
+All the text lives in one file, `content.py`. The script `build.py` reads it and writes the finished pages into `site/`.
 
-## Still to fill in (`PERSON` in content.py)
-`telegram`, `instagram`, `github`, `website` — empty values are hidden automatically.
+```
+content.py    all text: projects, resumes, about page, contacts
+build.py      turns content.py into HTML
+photos/       pictures for the About page
+site/         the generated website (not committed)
+```
+
+Run it locally with Python 3:
+
+```bash
+python3 build.py
+```
+
+Then open `site/index.html` in a browser. Pillow is optional; with it installed, photos are resized and compressed during the build.
+
+## Editing
+
+**Change any text.** Edit `content.py` and rebuild. Each string has an English, Russian and Uzbek version, written as `T("English", "Русский", "Oʻzbekcha")`.
+
+**Add a project.** Write its bullet points in the `B` dictionary, then add an entry to `PROJECTS`. To show it in a resume, add it to the matching block in `VARIANTS`.
+
+**Make a resume for a specific job.** Copy a block in `VARIANTS`, give it a new `slug`, and reorder or swap the bullet IDs. Each achievement is written once and reused, so nothing gets out of sync.
+
+**Add photos.** Put images into `photos/`. A file named `me.jpg` becomes the portrait; the rest appear on the About page in file-name order. Captions are optional and go in `CAPTIONS`.
+
+**Save a resume as PDF.** Open any resume page and press Ctrl+P (Cmd+P on Mac), then choose Save as PDF. Navigation is hidden in print.
+
+## Deployment
+
+Every push to `main` builds the site and publishes it to GitHub Pages through `.github/workflows/deploy.yml`. In the repository settings, Pages should use **GitHub Actions** as its source.
+
+If I move to my own domain, I only need to change `SITE_URL` in `content.py`. Links, the sitemap and search engine tags follow it automatically.
+
+## Contact
+
+Humoyun Hujaev, software engineer in Tashkent
+
+hujaevhumoyun01@gmail.com · [LinkedIn](https://www.linkedin.com/in/humoyun-hujaev/) · [GitHub](https://github.com/HumoyunXujaev)
+
+Need a project built? My team takes outside work at [Capibara Solutions](https://capibara-solutions.tech).
