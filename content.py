@@ -65,7 +65,43 @@ UI = {
         'Вдохновлено <a href="https://motherfuckingwebsite.com">motherfuckingwebsite.com</a>.',
         '<a href="https://motherfuckingwebsite.com">motherfuckingwebsite.com</a> ilhomida yaratilgan.'),
     "theme": T("Switch theme", "Сменить тему", "Mavzuni almashtirish"),
-    "theme_label": T("Theme", "Тема", "Mavzu"),
+    "lang": T("Language", "Язык", "Til"),
+    "invite": T("Like one of these projects? Want something similar, want to buy one or continue it together, or have an idea of your own? Get in touch, I'm happy to talk.",
+                "Понравился какой-то проект? Хотите похожий, хотите купить или продолжить его вместе, или есть своя идея? Без проблем, выходите на связь, всё обсудим.",
+                "Biror loyiha yoqdimi? Shunga oʻxshashini xohlaysizmi, sotib olmoqchi yoki birga davom ettirmoqchimisiz, yoki oʻz gʻoyangiz bormi? Bemalol bogʻlaning, gaplashamiz."),
+    "invite_subject": T("About a project", "По поводу проекта", "Loyiha haqida"),
+}
+
+# Text above the list on the projects page; {n} is counted from PROJECTS automatically.
+PROJECT_COUNT = T("projects on this page", None, "ta loyiha shu sahifada")   # Russian: see ru_projects
+
+def ru_projects(n):
+    """1 проект, 2 проекта, 17 проектов"""
+    if n % 10 == 1 and n % 100 != 11: return "проект на этой странице"
+    if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14): return "проекта на этой странице"
+    return "проектов на этой странице"
+
+# ── Search titles and descriptions (what Google and Yandex show). Keep descriptions under ~160 characters.
+SEO = {
+    "index.html": (
+        T("Humoyun Hujaev: Go and Python Backend, Full-Stack Developer in Tashkent",
+          "Хумоюн Хужаев: backend и full-stack разработчик в Ташкенте (Go, Python)",
+          "Humoyun Hujaev: Toshkentdagi backend va full-stack dasturchi (Go, Python)"),
+        T("Software engineer in Tashkent with 3+ years in production: Go, Python and Node.js backends, web apps, iOS and Android, Telegram bots, AI. Resumes and projects.",
+          "Разработчик из Ташкента, 3+ года в production: backend на Go, Python и Node.js, веб, iOS и Android, Telegram-боты, AI. Проекты, резюме и контакты.",
+          "Toshkentlik dasturchi, production'da 3+ yil: Go, Python va Node.js backend, veb, iOS va Android, Telegram-botlar, AI. Loyihalar, rezyume va aloqa.")),
+    "projects.html": (
+        T("Projects by Humoyun Hujaev: apps, Telegram bots, backends, AI",
+          "Проекты Хумоюна Хужаева: приложения, Telegram-боты, backend, AI",
+          "Humoyun Hujaev loyihalari: ilovalar, Telegram-botlar, backend, AI"),
+        T("{n} projects with role, stack and results: Rozi, Momento, BotirCollect, Sklad, LemonShip, iTV.uz and more. Get in touch to order a similar one.",
+          "Проекты ({n}) с ролью, стеком и результатами: Rozi, Momento, BotirCollect, Sklad, LemonShip, iTV.uz и другие. Можно заказать похожий.",
+          "{n} ta loyiha: rol, stek va natijalar. Rozi, Momento, BotirCollect, Sklad, LemonShip, iTV.uz va boshqalar. Shunga oʻxshashini buyurtma qilish mumkin.")),
+    "about.html": (
+        T("About Humoyun Hujaev, software engineer from Tashkent", "О Хумоюне Хужаеве, разработчике из Ташкента", "Humoyun Hujaev haqida, Toshkentlik dasturchi"),
+        T("Who Humoyun Hujaev is outside of work: languages, judo and sambo, interests, how he works and learns, photos.",
+          "Кто такой Хумоюн Хужаев вне работы: языки, дзюдо и самбо, интересы, как он работает и учится, фото.",
+          "Humoyun Hujaev ishdan tashqarida: tillar, dzyudo va sambo, qiziqishlar, qanday ishlashi va oʻrganishi, rasmlar.")),
 }
 
 SUMMARY_HOME = T(

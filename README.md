@@ -22,6 +22,7 @@ All the text lives in one file, `content.py`. The script `build.py` reads it and
 ```
 content.py    all text: projects, resumes, about page, contacts
 build.py      turns content.py into HTML
+assets/       site icon and the picture shown when a link is shared
 photos/       pictures for the About page
 site/         the generated website (not committed)
 ```
@@ -38,9 +39,11 @@ Then open `site/index.html` in a browser. Pillow is optional; with it installed,
 
 **Change any text.** Edit `content.py` and rebuild. Each string has an English, Russian and Uzbek version, written as `T("English", "Русский", "Oʻzbekcha")`.
 
-**Add a project.** Write its bullet points in the `B` dictionary, then add an entry to `PROJECTS`. To show it in a resume, add it to the matching block in `VARIANTS`.
+**Add a project.** Write its bullet points in the `B` dictionary, then add an entry to `PROJECTS`. The counter and the 1 / N indicator update by themselves. To show it in a resume, add it to the matching block in `VARIANTS`.
 
 **Make a resume for a specific job.** Copy a block in `VARIANTS`, give it a new `slug`, and reorder or swap the bullet IDs. Each achievement is written once and reused, so nothing gets out of sync.
+
+**Change search titles and descriptions.** Edit `SEO` in `content.py`.
 
 **Add photos.** Put images into `photos/`. A file named `me.jpg` becomes the portrait; the rest appear on the About page in file-name order. Captions are optional and go in `CAPTIONS`.
 
