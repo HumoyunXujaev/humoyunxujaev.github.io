@@ -344,6 +344,47 @@ B.update({
   "Xavfsizlik va doʻkon talablarini joriy qildim: maʼlumotlar bazasi, Redis va S3 portlari yopiq, maxfiy fayllarga imzolangan havolalar, rasmlardan EXIF/GPS olib tashlash, xodimlar rollari va huquqlari, naqd pulni ikki kishi tasdiqlashi, kontent ustidan shikoyat va App Store hamda Google Play uchun akkauntni oʻchirish."),
 })
 
+# Momento (hackathon product, team Flux) and BotirCollect (debt collection) bullets.
+B.update({
+ "mo_product": T(
+  "Built Momento with team Flux at the Zero to One hackathon (Tashkent): an event guest takes one selfie in a Telegram Mini App and within seconds gets every photo they appear in, including group shots and background, plus a personal music video and story cards branded for the event and its sponsors.",
+  "Сделал Momento с командой Flux на хакатоне Zero to One (Ташкент): гость ивента делает одно селфи в Telegram Mini App и за секунды получает все фото, где он есть, включая групповые и на дальнем плане, а также личный ролик под музыку и карточки для сторис с брендом ивента и спонсоров.",
+  "Momento'ni Flux jamoasi bilan Zero to One hakatonida (Toshkent) yaratdim: ivent mehmoni Telegram Mini App'da bitta selfi qiladi va bir necha soniyada oʻzi bor barcha rasmlarni, jumladan guruh va orqa fondagi rasmlarni, hamda ivent va homiylar brendi tushirilgan shaxsiy musiqali rolik va storis kartochkalarini oladi."),
+ "mo_ml": T(
+  "Built the face pipeline on CPU: InsightFace (SCRFD detection + ArcFace embeddings) on ONNX Runtime, vector search in PostgreSQL with pgvector (HNSW), arq + Redis workers for recognition, imports from Google Drive and Yandex Disk, and photos that a photographer uploads later reach the guest automatically.",
+  "Собрал пайплайн распознавания лиц на CPU: InsightFace (детекция SCRFD + эмбеддинги ArcFace) на ONNX Runtime, векторный поиск в PostgreSQL с pgvector (HNSW), воркеры arq + Redis для распознавания, импорт из Google Drive и Яндекс Диска; фото, которые фотограф догружает позже, приходят гостю сами.",
+  "CPU'da yuzni tanish pipeline'ini yigʻdim: ONNX Runtime'da InsightFace (SCRFD detektsiya + ArcFace embedding'lar), pgvector (HNSW) bilan PostgreSQL'da vektor qidiruv, tanish uchun arq + Redis workerlari, Google Drive va Yandex Disk'dan import; fotograf keyinroq yuklagan rasmlar mehmonga oʻzi yetib boradi."),
+ "mo_roles": T(
+  "Built four roles on one FastAPI backend: guest (Mini App and aiogram bot), organizer web panel (events, branding, sponsors, music, Live screen, sponsor report, mailing), photographer cabinet (own shoots with a QR code, selling photos to guests, watermark, portfolio) and admin; Next.js 15 + TypeScript frontend.",
+  "Сделал четыре роли на одном backend на FastAPI: гость (Mini App и бот на aiogram), веб-панель организатора (ивенты, бренд, спонсоры, музыка, Live-экран, отчёт для спонсоров, рассылка), кабинет фотографа (свои съёмки с QR, продажа фото гостям, подпись на кадрах, портфолио) и админ; фронтенд на Next.js 15 + TypeScript.",
+  "Bitta FastAPI backend'da toʻrtta rol yaratdim: mehmon (Mini App va aiogram bot), tashkilotchi veb-paneli (iventlar, brend, homiylar, musiqa, Live-ekran, homiylar uchun hisobot, xabarnoma), fotograf kabineti (QR bilan oʻz suratga olishlari, rasmlarni mehmonlarga sotish, kadrlardagi imzo, portfolio) va admin; frontend Next.js 15 + TypeScript'da."),
+ "mo_video": T(
+  "Generated videos automatically: beat-synced montage with OpenCV and ffmpeg, a personal reel for each guest and a recap, aftermovie and teaser for the organizer on the same night.",
+  "Сделал автоматическую генерацию видео: монтаж в бит на OpenCV и ffmpeg, личный ролик для каждого гостя, а для организатора «Итоги дня», aftermovie и тизер в тот же вечер.",
+  "Videolarni avtomatik yaratishni qildim: OpenCV va ffmpeg'da bitga mos montaj, har bir mehmon uchun shaxsiy rolik, tashkilotchi uchun esa oʻsha kechaning oʻzida «Kun yakunlari», aftermovie va tizer."),
+ "mo_quality": T(
+  "Load-tested the guest flow with 700 guests in 2 minutes (QR from the stage); added a shared Telegram rate limit in Redis (up to 22 messages/s), streaming of large files, private photos in SeaweedFS (S3) behind signed links, explicit consent before face search, 297 automated tests, and deployment with Docker and Caddy HTTPS.",
+  "Провёл нагрузочный прогон пути гостя: 700 гостей за 2 минуты (QR со сцены); добавил общий лимит Telegram в Redis (до 22 сообщений/с), потоковую отдачу больших файлов, приватные фото в SeaweedFS (S3) по подписанным ссылкам, явное согласие перед поиском по лицу, 297 автотестов и деплой на Docker и Caddy с HTTPS.",
+  "Mehmon yoʻlini yuklama bilan sinadim: 2 daqiqada 700 mehmon (sahnadan QR); Redis'da umumiy Telegram limiti (soniyasiga 22 tagacha xabar), katta fayllarni oqim bilan berish, SeaweedFS'da (S3) imzolangan havolali maxfiy rasmlar, yuz boʻyicha qidiruvdan oldin aniq rozilik, 297 ta avtotest va Docker hamda HTTPS'li Caddy'da deploy qoʻshdim."),
+
+ "bc_product": T(
+  "Designed and built BotirCollect, a field debt-collection platform (hard collection) for banks and microfinance lenders: nightly import of overdue contracts, routing to curators by territory, assignment to collectors, GPS-tracked shifts, field visits with photo and location proof, curator review, routes, KPIs, Skip Trace, debtor SMS, dashboards and reports.",
+  "Спроектировал и разработал BotirCollect, платформу выездного взыскания долгов (hard collection) для банков и МФО: ночной импорт просроченных договоров, распределение кураторам по территориям, назначение коллекторам, смены с GPS-трекингом, выезды с фото- и геоподтверждением, проверка куратором, маршруты, KPI, Skip Trace, SMS должникам, дашборды и отчёты.",
+  "BotirCollect'ni loyihalab yaratdim: banklar va MMT'lar uchun qarzni joyida undirish platformasi (hard collection): muddati oʻtgan shartnomalarni tungi import qilish, hududlar boʻyicha kuratorlarga taqsimlash, kollektorlarga biriktirish, GPS-kuzatuvli smenalar, foto va geo-tasdiqli tashriflar, kurator tekshiruvi, marshrutlar, KPI, Skip Trace, qarzdorlarga SMS, dashboardlar va hisobotlar."),
+ "bc_backend": T(
+  "Built the backend on Django 5.2, DRF, Celery, PostgreSQL 16 and Redis, with Soft, Hard and Legal stages of a case, a call-centre queue, and a creditor API signed with HMAC-SHA256 plus Excel import and status feedback for banks; regions, districts (SOATO) and mahallas with their boundaries are loaded in one command.",
+  "Сделал backend на Django 5.2, DRF, Celery, PostgreSQL 16 и Redis: стадии дела Soft, Hard и Legal, очередь колл-центра, API для кредиторов с подписью HMAC-SHA256, импорт из Excel и обратная связь по статусам для банков; регионы, районы (СОАТО) и махалли с границами загружаются одной командой.",
+  "Backend'ni Django 5.2, DRF, Celery, PostgreSQL 16 va Redis'da yaratdim: ishning Soft, Hard va Legal bosqichlari, call-markaz navbati, HMAC-SHA256 imzoli kreditorlar API'si, Excel'dan import va banklar uchun statuslar boʻyicha qayta aloqa; viloyatlar, tumanlar (SOATO) va mahallalar chegaralari bilan bitta buyruqda yuklanadi."),
+ "bc_apps": T(
+  "Built the collector's Android app (Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, WorkManager, OpenStreetMap) with a route map and auto-arrival, offline search and drafts, a bonus simulator and a curator mode; and a React 19 + TypeScript web cabinet for curators, admins, management and security in Russian and Uzbek.",
+  "Сделал Android-приложение коллектора (Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, WorkManager, OpenStreetMap) с картой маршрута и автоприбытием, офлайн-поиском и черновиками, симулятором бонусов и режимом куратора; и веб-кабинет на React 19 + TypeScript для кураторов, админов, руководства и службы безопасности на русском и узбекском.",
+  "Kollektor uchun Android ilova (Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, WorkManager, OpenStreetMap) yaratdim: avto-yetib kelishli marshrut xaritasi, oflayn qidiruv va qoralamalar, bonus simulyatori va kurator rejimi; hamda kuratorlar, adminlar, rahbariyat va xavfsizlik xizmati uchun rus va oʻzbek tillarida React 19 + TypeScript veb-kabinet."),
+ "bc_security": T(
+  "Built in protection of personal data: passport data and PINFL encrypted with Fernet with key rotation, an HMAC blind index for search instead of plaintext, login codes stored as hashes with limits, and monitoring of every login and action; covered the backend with 177 automated tests and prepared HTTPS deployment with Caddy and backups.",
+  "Заложил защиту персональных данных: паспортные данные и ПИНФЛ шифруются Fernet с ротацией ключей, поиск идёт по HMAC blind index вместо открытого текста, коды входа хранятся хешами с лимитами попыток, каждый вход и действие отслеживаются; покрыл backend 177 автотестами и подготовил деплой с HTTPS через Caddy и бэкапами.",
+  "Shaxsiy maʼlumotlar himoyasini joriy qildim: pasport maʼlumotlari va JShShIR kalitlarni almashtirish imkoni bilan Fernet orqali shifrlanadi, qidiruv ochiq matn oʻrniga HMAC blind index orqali ishlaydi, kirish kodlari urinishlar limiti bilan xesh holida saqlanadi, har bir kirish va harakat kuzatiladi; backend'ni 177 ta avtotest bilan qamradim va Caddy orqali HTTPS hamda zaxira nusxalar bilan deploy tayyorladim."),
+})
+
 REMOTE = T("Remote", "Удалённо", "Masofaviy")
 PRESENT_LOGIT = T("Jun 2023 – Present", "Июнь 2023 – н. в.", "Iyun 2023 – hozirgacha")
 
@@ -425,6 +466,20 @@ E = {
    role=T("Full-Stack & Mobile Engineer (freelance)", "Full-Stack и мобильный инженер (фриланс)", "Full-Stack va mobil muhandis (frilans)"),
    dates=T("2026", "2026", "2026"), place=PERSON["location"],
    stack="Kotlin Multiplatform · Compose Multiplatform · Ktor · NestJS · TypeScript · Prisma · PostgreSQL · Redis · React · Docker · Caddy"),
+ "momento": dict(company="Momento",
+   about=T("hackathon product, team Flux · selfie search of event photos in Telegram",
+           "продукт с хакатона, команда Flux · поиск своих фото с ивента по селфи в Telegram",
+           "hakaton mahsuloti, Flux jamoasi · Telegram'da selfi orqali ivent rasmlarini qidirish"),
+   role=T("Full-Stack & ML Engineer", "Full-Stack и ML-инженер", "Full-Stack va ML muhandis"),
+   dates=T("Dec 2026", "Дек. 2026", "Dekabr 2026"), place=PERSON["location"],
+   stack="Python · FastAPI · InsightFace · ONNX Runtime · PostgreSQL · pgvector · arq · Redis · SeaweedFS · aiogram · Next.js · ffmpeg · Docker · Caddy"),
+ "botircollect": dict(company="BotirCollect",
+   about=T("field debt-collection platform for banks and microfinance lenders, preparing a pilot",
+           "платформа выездного взыскания долгов для банков и МФО, готовится пилот",
+           "banklar va MMT'lar uchun qarzni joyida undirish platformasi, pilotga tayyorlanmoqda"),
+   role=T("Full-Stack & Mobile Engineer", "Full-Stack и мобильный инженер", "Full-Stack va mobil muhandis"),
+   dates=T("2026", "2026", "2026"), place=PERSON["location"],
+   stack="Python · Django 5.2 · DRF · Celery · PostgreSQL 16 · Redis · Kotlin · Jetpack Compose · React 19 · TypeScript · Docker · Caddy"),
  "capibara": dict(company="Capibara Solutions",
    about=T("my software outsourcing studio · founder", "моя аутсорс-студия разработки · основатель", "dasturiy autsorsing studiyam · asoschi"),
    role=T("Founder · Full-Stack Engineer", "Основатель · Full-Stack-инженер", "Asoschi · Full-Stack muhandis"),
@@ -483,6 +538,8 @@ VARIANTS = [
   entries=[
    ("freelance", {}, [
      ("rozi", ["rz_product", "rz_mobile", "rz_api", "rz_panel"]),
+     ("momento", ["mo_product", "mo_ml"]),
+     ("botircollect", ["bc_product", "bc_backend"]),
      ("capibara", ["cb_founder", "cb_site"]),
      ("lemonship", ["ls_founder", "ls_parsing", "ls_ml", "ls_perf", "ls_features", "ls_stack", "ls_money"]),
      ("sklad", ["sk_product", "sk_ai", "sk_ledger", "sk_fx", "sk_quality"]),
@@ -521,6 +578,8 @@ VARIANTS = [
    ("itv", {}, ["itv_migration", "itv_notify", "itv_gateway", "itv_proxy", "itv_stability", "itv_team", "itv_promo"]),
    ("freelance", {}, [
      ("rozi", ["rz_product", "rz_api", "rz_security", "rz_quality"]),
+     ("botircollect", ["bc_product", "bc_backend", "bc_security"]),
+     ("momento", ["mo_product", "mo_ml", "mo_quality"]),
      ("capibara", ["cb_founder"]),
      ("lemonship", ["ls_founder", "ls_parsing", "ls_ml", "ls_perf", "ls_stack", "ls_money"]),
      ("sklad", ["sk_product", "sk_ledger", "sk_ai", "sk_fx", "sk_quality"]),
@@ -549,6 +608,7 @@ VARIANTS = [
    ("itv", {}, ["itv_migration", "itv_notify", "itv_gateway", "itv_proxy", "itv_stability", "itv_team", "itv_promo"]),
    ("freelance", {}, [
      ("rozi", ["rz_product", "rz_api", "rz_quality"]),
+     ("momento", ["mo_product", "mo_ml"]),
      ("capibara", ["cb_founder"]),
      ("lemonship", ["ls_founder", "ls_parsing", "ls_ml", "ls_perf", "ls_stack"]),
      ("sklad", ["sk_product", "sk_ledger", "sk_ai", "sk_quality"]),
@@ -581,6 +641,8 @@ VARIANTS = [
   entries=[
    ("freelance", {}, [
      ("rozi", ["rz_product", "rz_api"]),
+     ("momento", ["mo_product", "mo_ml", "mo_quality"]),
+     ("botircollect", ["bc_product", "bc_backend", "bc_security"]),
      ("capibara", ["cb_founder"]),
      ("lemonship", ["ls_founder", "ls_parsing", "ls_ml", "ls_perf", "ls_stack", "ls_money"]),
      ("sklad", ["sk_product", "sk_ai", "sk_ledger", "sk_fx", "sk_quality"]),
@@ -614,6 +676,8 @@ VARIANTS = [
   entries=[
    ("freelance", {}, [
      ("rozi", ["rz_product", "rz_panel", "rz_mobile"], dict(stack="React · TypeScript · Vite · Compose Multiplatform · NestJS · PostgreSQL")),
+     ("momento", ["mo_product", "mo_roles"]),
+     ("botircollect", ["bc_product", "bc_apps"]),
      ("capibara", ["cb_founder", "cb_site"]),
      ("lemonship", ["ls_founder", "ls_ml", "ls_features", "ls_stack"],
       dict(stack="Next.js 14 · React · TypeScript · Tailwind CSS · Telegram Mini App · Django/DRF")),
@@ -652,6 +716,7 @@ VARIANTS = [
     ["ikids_rewrite", "ikids_release", "ikids_tv", "itv_promo_android", "itv_migration"]),
    ("freelance", {}, [
      ("rozi", ["rz_mobile", "rz_product", "rz_security"], dict(stack="Kotlin Multiplatform · Compose Multiplatform · Ktor · Koin · Coil · Yandex Maps · iOS + Android")),
+     ("botircollect", ["bc_apps", "bc_security"], dict(stack="Kotlin · Jetpack Compose · Hilt · Room + SQLCipher · WorkManager · OpenStreetMap")),
      ("android_exp", ["android_concepts"]),
      ("capibara", ["cb_founder"]),
      ("sklad", ["sk_product", "sk_ai"]),
@@ -694,6 +759,20 @@ PROJECTS = [
   dates=T("2026 · apps launching Dec 2026", "2026 · приложения выходят в декабре 2026", "2026 · ilovalar 2026-yil dekabrida"),
   stack="Kotlin Multiplatform · Compose Multiplatform · Ktor · Koin · NestJS 11 · TypeScript · Prisma · PostgreSQL 16 · Redis · Zod · React 19 · Vite · Payme · Yandex Maps · Telegram Gateway · Docker · Caddy · SeaweedFS · Cloudflare",
   bullets=["rz_product", "rz_mobile", "rz_api", "rz_panel", "rz_quality", "rz_security"], link="https://rozi.org.uz"),
+ dict(id="momento", name="Momento",
+  what=T("Event photos found by selfie: a guest takes one selfie in Telegram and gets all their photos, a personal music video and story cards branded for the event. Organizers get videos for social media and a sponsor report the same night. Built with team Flux at the Zero to One hackathon in Tashkent.",
+         "Фото с ивента по селфи: гость делает одно селфи в Telegram и получает все свои фото, личный ролик под музыку и карточки для сторис с брендом ивента. Организатор в тот же вечер получает ролики для соцсетей и отчёт для спонсоров. Сделано с командой Flux на хакатоне Zero to One в Ташкенте.",
+         "Selfi orqali ivent rasmlari: mehmon Telegram'da bitta selfi qiladi va barcha rasmlarini, shaxsiy musiqali rolik va ivent brendi tushirilgan storis kartochkalarini oladi. Tashkilotchi oʻsha kechaning oʻzida ijtimoiy tarmoqlar uchun roliklar va homiylar uchun hisobot oladi. Toshkentdagi Zero to One hakatonida Flux jamoasi bilan yaratilgan."),
+  role=E["momento"]["role"], dates=E["momento"]["dates"],
+  stack="Python 3.12 · FastAPI · async SQLAlchemy · InsightFace (SCRFD + ArcFace) · ONNX Runtime · PostgreSQL 16 · pgvector · arq · Redis · SeaweedFS · aiogram 3 · Next.js 15 · TypeScript · OpenCV · ffmpeg · Docker · Caddy",
+  bullets=["mo_product", "mo_ml", "mo_roles", "mo_video", "mo_quality"], link="https://usemomento.live"),
+ dict(id="botircollect", name="BotirCollect",
+  what=T("Field debt-collection platform for banks and microfinance lenders: contracts are imported every night and routed to curators and collectors, who visit debtors with GPS, photo and location proof. Backend, Android app for collectors and a web cabinet for the office, all built by me.",
+         "Платформа выездного взыскания долгов для банков и МФО: договоры импортируются каждую ночь и распределяются кураторам и коллекторам, которые выезжают к должникам с GPS, фото- и геоподтверждением. Backend, Android-приложение коллектора и веб-кабинет для офиса, всё сделано мной.",
+         "Banklar va MMT'lar uchun qarzni joyida undirish platformasi: shartnomalar har kecha import qilinib, kuratorlar va kollektorlarga taqsimlanadi, ular qarzdorlarga GPS, foto va geo-tasdiq bilan boradi. Backend, kollektorlar uchun Android ilova va ofis uchun veb-kabinet, barchasini oʻzim yaratdim."),
+  role=E["botircollect"]["role"], dates=E["botircollect"]["dates"],
+  stack="Python 3.13 · Django 5.2 · DRF · Celery · PostgreSQL 16 · Redis · Kotlin · Jetpack Compose · Hilt · Room + SQLCipher · WorkManager · OpenStreetMap · React 19 · TypeScript · Vite · Tailwind · TanStack Query · Docker · Caddy",
+  bullets=["bc_product", "bc_backend", "bc_apps", "bc_security"]),
  dict(id="logit-messaging", name="Logit: Telegram messaging engine",
   what=T("Asynchronous microservice for high-load Telegram mass messaging.",
          "Асинхронный микросервис для высоконагруженных Telegram-рассылок.",
